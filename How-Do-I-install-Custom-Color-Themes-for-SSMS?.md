@@ -1,0 +1,17 @@
+# VSColorThemes
+You can now install [VSColorThemes](https://github.com/Microsoft/VS-ColorThemes/tree/master/VSColorThemes) to SSMS. Installing these themes gives you many new themes:
+
+![Theme Options](https://raw.githubusercontent.com/tcartwright/SSMSThemeEditor/master/SSMSThemeEditor/images/options-themes.png)
+
+However, these themes do suffer from the same issue with the built in Dark theme with the unreadable Object Explorer right click. I have updated some of the colors in the Dark themes to make them readable.
+
+### There are two ways to install these themes:
+#### Installer
+I have created an [installer](https://github.com/tcartwright/SSMSThemeEditor/blob/master/install.ps1). Just download the repo as a zip or clone the repo. Then run the install.ps1 using powershell. The installer will attempt to install the themes to every ssms you have installed.
+
+#### Manual installation
+* Download the VSColorThemes vsix from [here](https://marketplace.visualstudio.com/items?itemName=JustinClareburtMSFT.ColorThemesforVisualStudio)
+* Unzip the vsix to a temporary folder
+* Find the path of your ssms.exe. There is an Extensions directory 
+* Copy the VSColorThemes folder you unzipped and all contents to the SSMS Extensions directory: Extensions\VSColorThemes\**
+* Overwrite the themes in Extensions\VSColorThemes\Themes\** with the customized themes found [here](https://github.com/tcartwright/SSMSThemeEditor/tree/master/SSMSThemeEditor/SSMSPkgDefThemes)
