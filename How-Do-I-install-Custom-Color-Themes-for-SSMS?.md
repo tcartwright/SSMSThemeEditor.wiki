@@ -1,5 +1,5 @@
 # VSColorThemes
-You can now install [VSColorThemes](https://github.com/Microsoft/VS-ColorThemes/tree/master/VSColorThemes) to SSMS. Installing these themes gives you many new themes:
+You can now install the [VSColorThemes](https://github.com/Microsoft/VS-ColorThemes/tree/master/VSColorThemes) extension to SSMS. Installing these themes gives you many new themes:
 
 ![Theme Options](https://raw.githubusercontent.com/tcartwright/SSMSThemeEditor/master/SSMSThemeEditor/images/options-themes.png)
 
