@@ -18,3 +18,8 @@ I have created an [installer](https://github.com/tcartwright/SSMSThemeEditor/blo
 
 ### Example SSMS Screenshot with themes installed
 ![Example SSMS](https://raw.githubusercontent.com/tcartwright/SSMSThemeEditor/master/SSMSThemeEditor/images/example-ssms.png)
+
+#### Things I discovered that were not friendly at all to theme colors:
+* Object Explorer
+* Registered Servers
+* Grid Results
