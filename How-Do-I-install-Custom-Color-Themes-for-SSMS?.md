@@ -16,7 +16,7 @@ I have created an [installer](https://github.com/tcartwright/SSMSThemeEditor/blo
 * Copy the VSColorThemes folder you unzipped and all contents to the SSMS Extensions directory: Extensions\VSColorThemes\**
 * Overwrite the themes in Extensions\VSColorThemes\Themes\** with the customized themes found [here](https://github.com/tcartwright/SSMSThemeEditor/tree/master/SSMSThemeEditor/SSMSPkgDefThemes)
 
-### Folder structure when complete (more or less) 
+#### Folder structure when complete (more or less) 
 <pre>
 {INSTALLLOCATION}\Microsoft SQL Server\{VERSION}\Tools\Binn\ManagementStudio\Extensions\VSColorThemes
 |   EULA.rtf
