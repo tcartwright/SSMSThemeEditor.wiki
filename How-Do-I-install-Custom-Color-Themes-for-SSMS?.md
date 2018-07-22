@@ -7,7 +7,7 @@ However, these themes do suffer from the same issue with the built in Dark theme
 
 ### There are two ways to install these themes:
 #### Installer
-I have created an [installer](https://github.com/tcartwright/SSMSThemeEditor/blob/master/install.ps1). Just download the repo as a zip or clone the repo. Then run the install.ps1 using powershell. The installer will attempt to install the themes to every ssms you have installed.
+I have created an [installer](https://github.com/tcartwright/SSMSThemeEditor/blob/master/install.ps1). Just download the repo as a zip or clone the repo. Then run the install.ps1 using powershell from the clone or from the unzipped folder. The installer will attempt to install the themes to every ssms you have installed.
 
 #### Manual installation
 * Download the VSColorThemes vsix from [here](https://marketplace.visualstudio.com/items?itemName=JustinClareburtMSFT.ColorThemesforVisualStudio)
