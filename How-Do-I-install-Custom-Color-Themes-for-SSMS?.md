@@ -3,7 +3,7 @@ You can now install the [VSColorThemes](https://github.com/Microsoft/VS-ColorThe
 
 ![Theme Options](https://raw.githubusercontent.com/tcartwright/SSMSThemeEditor/master/SSMSThemeEditor/images/options-themes.png)
 
-However, these themes do suffer from the same issue with the built in Dark theme with the unreadable Object Explorer right click. I have updated some of the colors in the Dark themes to make them readable.
+However, these themes do suffer from the same issue with the built in Dark theme with the unreadable Object Explorer right click. I have updated some of the colors in the Dark themes to make them readable. To do so I had to edit several of the font colors. The most obvious one is the File menus, and main window caption. 
 
 ### There are two ways to install these themes:
 #### Installer
